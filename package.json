@@ -4,7 +4,7 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "lerna run build",
+    "build": "node init && lerna run build",
     "test": "lerna run test",
     "precommit": "lint-staged"
   },
